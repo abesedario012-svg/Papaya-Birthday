@@ -1,0 +1,32 @@
+body {
+ background: #111;
+ color: white;
+ font-family: "Arial", sans-serif;
+ display: flex;
+ justify-content: center;
+ align-items:center;
+ height: 100vh;
+ margin: 0;
+}
+
+.contenedor {
+ text-align: center;
+}
+
+input {
+ padding: 10px;
+ font-size: 16px;
+}
+
+button {
+ padding: 10px 20px;
+ margin-left: 10px;
+ cursor: pointer;
+
+}
+
+#mensaje {
+ display: none;
+ margin-top: 20px;
+
+}
